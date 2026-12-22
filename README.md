@@ -10,6 +10,8 @@
 
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=loryanstrant&repository=HA-HidrateSpark-Bluetooth-Proxy&category=integration)
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 A native Home Assistant integration for HidrateSpark smart water bottles.
 Connects via Bluetooth — local adapter **or an ESPHome Bluetooth proxy** — and
 exposes the bottle as a Home Assistant device. No MQTT broker, no Docker
